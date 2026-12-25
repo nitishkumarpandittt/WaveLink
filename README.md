@@ -2,6 +2,8 @@
 
 A modern, responsive blog platform built with React, Vite, and Appwrite. Features a clean design.
 
+**Live Demo:** [wavelink.nitishh.in](https://wavelink.nitishh.in)
+
 ## 🚀 Features
 
 - **Modern UI/UX**: Created a smooth User interface and experience
@@ -34,7 +36,7 @@ A modern, responsive blog platform built with React, Vite, and Appwrite. Feature
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/nitishkumarpandittt/WaveLink.git
    cd WaveLink
    ```
 
